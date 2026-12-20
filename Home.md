@@ -12,7 +12,7 @@ High-throughput GPL-3.0 bioinformatics, chemoinformatics, molecular systematics,
 - **Companion Workspace & GUI Binaries:** `bio-suite-seqnet` (`seqnet/`), `bio-suite-supervisor` (`src/bin/bio_suite_supervisor.rs`), and `runie-align-view` (`src/bin/runie_align_view.rs`)
 - **Numerical & Parallel Foundation:** `candle-core v0.11.1`, `candle-nn v0.11.1`, `rayon v1.10`, `ureq`, `sha2`, `flate2`, `serde_json`
 - **Empirical Validation Portfolio:** `37` calibrated tools (`23.19×` aggregate benchmark speedup vs. external reference binaries), `30` published preprints (`PREPRINT-01`–`PREPRINT-30`), `143` published discoveries, and `68` curated empirical cohorts (`VAL-SET-001`–`VAL-SET-069`, `VAL-SET-066` unallocated)
-- **Indexed Source Inventory:** `92` Rust source modules and `1` integration test suites
+- **Indexed Source Inventory:** `93` Rust source modules and `1` integration test suites
 
 ### Public Repositories, Archives & Release Mirrors
 
